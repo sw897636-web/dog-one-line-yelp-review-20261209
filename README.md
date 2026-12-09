@@ -8,9 +8,9 @@ An entry for the [make.fun bounty](https://make.fun/bounty/u-namduong-dev1809-a-
 
 ## The line
 
-> Vet: 2 stars. Incredible smells, cold floor, other dogs. I would give five, but someone put a thermometer where the sun doesn't shine and everyone acted normal about it.
+> Vet: 5 stars. Free cheese, a floor that smells like every dog in town, and the doctor said hello to my butt before my face. Finally, a human with manners.
 
-169 characters, one line, pure ASCII. The vet is everything a dog loves — incredible smells, a cold floor, other dogs — worth five stars, until the thermometer moment, which everyone else pretends is normal. The star rating is part of the joke: two stars given, five deserved, three docked for one indignity.
+154 characters, one line, pure ASCII. The vet is everything a dog loves — free cheese, a floor that smells like every dog in town — and the doctor greets the dog the way dogs greet each other, butt first. Five stars, because finally, a human with manners.
 
 ## Run
 
