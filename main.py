@@ -7,7 +7,7 @@ Deterministic: the same fixed line every run, standard library only.
 
 import os
 
-LINE = "Vet: 2 stars. Incredible smells, cold floor, other dogs. I would give five, but someone put a thermometer where the sun doesn't shine and everyone acted normal about it."
+LINE = "Vet: 5 stars. Free cheese, a floor that smells like every dog in town, and the doctor said hello to my butt before my face. Finally, a human with manners."
 
 
 def main() -> None:
